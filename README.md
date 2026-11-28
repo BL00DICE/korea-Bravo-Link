@@ -11,6 +11,26 @@
 Developed by Bloodice for the IL-2 Korea community.
 
 ---
+## Screenshots / Captures d'écran
+
+<p align="center">
+  <img src="Bravo_Main.png" width="450" alt="Main interface">
+</p>
+
+<p align="center">
+  <b>Main interface / Interface principale</b>
+</p>
+
+<p align="center">
+  <img src="Bravo_LED_Test.png" width="450" alt="LED testing and learning">
+</p>
+
+<p align="center">
+  <b>LED testing and button learning / Test LED et apprentissage</b>
+</p>
+
+---
+
 
 ## 🇬🇧 ENGLISH
 
