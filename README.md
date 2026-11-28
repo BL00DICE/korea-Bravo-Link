@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Forum_Poster.png" width="600" alt="Korea Bravo Link Community Edition">
+</p>
+
 
 # KOREA BRAVO LINK
 
