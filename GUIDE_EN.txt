@@ -1,0 +1,48 @@
+KOREA BRAVO LINK — Community 1.4.1 RC
+Unofficial Windows utility for IL-2 Korea and Honeycomb Bravo.
+Close Korea Companion and other Bravo LED software before starting.
+Source edition: install Python 3 with Tkinter and PATH, run Installer.bat,
+then Lancer.vbs (or Lancer.bat for troubleshooting).
+Windows build: run Compiler_EXE.bat; the executable is in dist.
+The executable must be tested on Windows before public distribution.
+
+With the game closed, back up data\startup.cfg. Add or edit the existing
+sections below (do not duplicate sections). Match the port in the app.
+[KEY = telemetrydevice]
+ addr = "127.0.0.1"
+ decimation = 1
+ enable = true
+ port = 29373
+[END]
+[KEY = motiondevice]
+ addr = "127.0.0.1"
+ decimation = 1
+ enable = true
+ port = 29373
+[END]
+Start Link, then the game. LED test / learning stops the link; close the
+panel and click Start again. Select an LED and mode, click Learn, operate
+one control, test live and save. Physical assignments are local indications,
+not confirmed simulator states. They require fresh telemetry in normal use.
+Gear lights use telemetry for supported three-wheel layouts. DOOR is experimental.
+Profiles persist in %LOCALAPPDATA%\KoreaBravoLink\preferences.json.
+Export a backup before updating. Tray hides the window; Open/Exit restores
+or closes it. FR/EN requires restarting. Some technical messages are French.
+Private release candidate: third-party license review and external testing pending.
+
+CAPABILITIES AND LIMITATIONS — 1.4
+27 controllable LEDs, not 27 synchronized aircraft states. On the tested
+Sabre, gear LEDs use telemetry: green extended, red in transit, off retracted.
+Other LEDs may be assigned to available rules: active stream, engine RPM,
+flaps, airbrakes, gear + flaps, low altitude, rapid descent, high RPM and bank.
+These rules do not represent native aircraft systems named on the Bravo.
+The 21 non-gear LEDs can also follow learned physical inputs (fresh telemetry
+required in normal operation). This does not confirm their effect in game.
+No native parking brake, autopilot, fire, engine, fuel, oil, hydraulic or
+ electrical warning synchronization. DOOR is experimental, unverified and
+hidden by default. Do not interpret reassigned lights as actual failures.
+Free unofficial community project. V1.3 flight, tray and language switching
+were tested on one Windows installation; V1.4 changes icons and documentation.
+Rebuild and verify on Windows. License review and external testing pending.
+
+1.4.1 RC: protection double lancement / single-instance protection. Windows validation pending.

@@ -1,0 +1,37 @@
+Korea Bravo Link Community 1.1 beta — Windows
+Fermer Korea Companion et tout autre pilote de LED Bravo avant de lancer.
+Installer Python 3 avec Tkinter et PATH, puis Installer.bat et Lancer.bat.
+Compiler_EXE.bat permet de produire dist\KoreaBravoLink.exe sur Windows.
+Dans data\startup.cfg du jeu (jeu fermé, sauvegarder avant modification),
+activer telemetrydevice et motiondevice, addr="127.0.0.1", port=29373,
+decimation=1, enable=true. Le port est modifiable dans Link.
+Le programme ne modifie pas le jeu. Ne pas lancer en parallèle de Companion.
+Test LED / apprentissage arrête la liaison : fermer le panneau puis Démarrer.
+Les affectations physiques priment sur la télémétrie et sont actives seulement
+avec un flux télémétrique récent. Train automatique pour géométrie à trois roues.
+Les voyants de panne réaffectés ne représentent pas des pannes réelles.
+DOOR non validé. Profil et journal dans %LOCALAPPDATA%\KoreaBravoLink.
+Cette beta source est destinée aux essais privés avant publication gratuite.
+EXE non compilé ici ; validation Windows et licences avant diffusion publique.
+
+V1.1 : thème sombre, import/export JSON, bouton Tray (zone de notification),
+FR/EN (fenêtre principale seulement, redémarrage nécessaire), DOOR masqué
+par défaut (bouton DOOR puis redémarrage). Installer.bat installe aussi
+pystray et Pillow. Les préférences V1.0 sont conservées automatiquement.
+Le bouton Tray masque la fenêtre ; menu Ouvrir ou Quitter pour la retrouver.
+EN: Run Installer.bat then Lancer.bat. Close other Bravo LED software first.
+Use FR/EN then restart for English main window. Learning and telemetry rule
+names remain French. Export/Import JSON shares assignments, not UDP settings.
+
+V1.1.1 : contraste des menus corrigé, mode enregistré affiché à la sélection.
+Les V1.0, V1.1 et V1.1.1 utilisent le même fichier :
+%LOCALAPPDATA%\KoreaBravoLink\preferences.json
+Ne pas supprimer ce dossier. Pour récupérer un profil sauvegardé, utiliser Importer.
+Avant import, une copie preferences.before_import.json est créée.
+
+V1.2 beta : compteur de commandes personnalisées chargées, traduction des
+menus d'affectation et des modes, Lancer.vbs sans console (Pythonw requis).
+Les valeurs JSON restent en français pour préserver les anciens profils.
+Quelques messages de diagnostic restent en français. Compilation EXE sur Windows.
+
+1.4.1 RC: protection double lancement / single-instance protection. Windows validation pending.

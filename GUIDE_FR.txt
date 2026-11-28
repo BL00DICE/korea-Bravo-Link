@@ -1,0 +1,36 @@
+KOREA BRAVO LINK — Community 1.4.1 RC
+Utilitaire Windows non officiel pour IL-2 Korea et Honeycomb Bravo.
+Fermer Korea Companion et tout autre pilote de LED Bravo.
+Version source : Python 3 avec Tkinter et PATH, Installer.bat puis Lancer.vbs.
+Compiler_EXE.bat produit dist\KoreaBravoLink.exe sous Windows.
+Jeu fermé, sauvegarder data\startup.cfg. Modifier ou ajouter les deux blocs
+indiqués dans GUIDE_EN.txt, sans les dupliquer. Le port doit correspondre
+à celui du logiciel (29373 par défaut).
+Lancer Link puis Korea. Le panneau Test LED arrête la liaison : le fermer
+puis cliquer Démarrer. Choisir un voyant et un mode, Apprendre, actionner
+une seule commande, tester en direct et enregistrer le profil.
+Les commandes physiques ne confirment pas l'état réel du jeu et nécessitent
+un flux récent en utilisation normale. Train automatique à trois roues.
+DOOR expérimental. Profils dans %LOCALAPPDATA%\KoreaBravoLink\preferences.json.
+Exporter une sauvegarde avant mise à jour. Tray masque la fenêtre ; utiliser
+Ouvrir ou Quitter dans son menu. FR/EN nécessite un redémarrage.
+Version candidate privée : licences et essais externes encore à valider.
+
+CAPACITÉS ET LIMITES — 1.4
+27 LED pilotables, pas 27 états avion synchronisés. Sur le Sabre testé,
+les trois trains utilisent la télémétrie : vert sorti, rouge en transit,
+éteint rentré. Les autres LED peuvent être réaffectées aux règles disponibles :
+flux actif, régime moteur, volets, aérofreins, train + volets, altitude basse,
+descente rapide, régime élevé et inclinaison forte. Ces règles ne sont pas
+les états natifs des systèmes portant les mêmes noms sur le Bravo.
+Les 21 LED hors train peuvent aussi suivre des commandes physiques apprises
+(avec télémétrie récente en mode normal). Cela ne confirme pas leur effet en jeu.
+Pas de synchronisation native du frein de parking, pilote automatique,
+incendie, alertes moteur, carburant, huile, hydraulique ou électricité.
+DOOR expérimental, non validé, masqué par défaut. Ne pas utiliser comme
+indication fiable d'une panne réelle. Projet gratuit non officiel.
+V1.3 testée en vol, Tray et FR/EN sur une installation Windows ; V1.4
+change les icônes et la documentation. Recompiler et vérifier sous Windows.
+Publication publique après vérification des licences et essais externes.
+
+1.4.1 RC: protection double lancement / single-instance protection. Windows validation pending.
