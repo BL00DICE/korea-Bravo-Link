@@ -35,5 +35,6 @@ class PhysicalRules:
     if presses%2:latched=not latched
     until=now+1
    self.memory[lamp]=(active,latched,until,count)
-   state[lamp]={'Momentané':active,'Position':active,'Impulsion':now<until,'Bascule':latched,'Clignotant':latched and int(now*4)%2==0}.get(mode,False)
+   output={'Momentané':active,'Position':active,'Impulsion':now<until,'Bascule':latched,'Clignotant':latched and int(now*4)%2==0}.get(mode,False)
+   state[lamp]=not output if c.get('invert') is True else output
   return state

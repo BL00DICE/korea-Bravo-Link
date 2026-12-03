@@ -1,0 +1,1 @@
+V1.4.3: changement de mode sans reapprentissage / change mode without relearning. Direct test disabled during learning.

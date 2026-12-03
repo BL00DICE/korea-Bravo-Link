@@ -1,20 +1,26 @@
-KOREA BRAVO LINK — Community 1.4.1 RC
-Utilitaire Windows non officiel pour IL-2 Korea et Honeycomb Bravo.
-Fermer Korea Companion et tout autre pilote de LED Bravo.
-Version source : Python 3 avec Tkinter et PATH, Installer.bat puis Lancer.vbs.
-Compiler_EXE.bat produit dist\KoreaBravoLink.exe sous Windows.
-Jeu fermé, sauvegarder data\startup.cfg. Modifier ou ajouter les deux blocs
-indiqués dans GUIDE_EN.txt, sans les dupliquer. Le port doit correspondre
-à celui du logiciel (29373 par défaut).
-Lancer Link puis Korea. Le panneau Test LED arrête la liaison : le fermer
-puis cliquer Démarrer. Choisir un voyant et un mode, Apprendre, actionner
-une seule commande, tester en direct et enregistrer le profil.
-Les commandes physiques ne confirment pas l'état réel du jeu et nécessitent
-un flux récent en utilisation normale. Train automatique à trois roues.
-DOOR expérimental. Profils dans %LOCALAPPDATA%\KoreaBravoLink\preferences.json.
-Exporter une sauvegarde avant mise à jour. Tray masque la fenêtre ; utiliser
-Ouvrir ou Quitter dans son menu. FR/EN nécessite un redémarrage.
-Version candidate privée : licences et essais externes encore à valider.
+KOREA BRAVO LINK — V1.4.3
+Gratuit, indépendant, Windows.
+Fermer les autres logiciels pilotant les LED Bravo. Exporter le profil avant mise à jour.
+Mode autonome : jeu fermé, sauvegarder data\startup.cfg et configurer les deux blocs ci-dessous (sans doublons). Port Bravo : 29373.
+Avec Korea Companion V4.3.2 : conserver le jeu sur 29373, lancer Companion puis Bravo sur 29374.
+
+[KEY = telemetrydevice]
+ addr = "127.0.0.1"
+ decimation = 1
+ enable = true
+ port = 29373
+[END]
+[KEY = motiondevice]
+ addr = "127.0.0.1"
+ decimation = 1
+ enable = true
+ port = 29373
+[END]
+
+Windows : lancer KoreaBravoLink.exe. Sources : Python avec Tkinter, Installer.bat puis Lancer.vbs ; Compiler_EXE.bat pour compiler.
+Fermer Test LED / apprentissage puis cliquer Démarrer. Choisir le voyant et le mode, Apprendre, actionner une commande, enregistrer. Le changement de mode ne nécessite plus de réapprentissage. L’inversion ON/OFF agit sur la sortie locale, pas sur l’état réel du jeu. Le test direct est désactivé pendant l’apprentissage. La bascule est réinitialisée au démarrage ou en perte de télémétrie.
+Profils : %LOCALAPPDATA%\KoreaBravoLink\preferences.json. Tray : Ouvrir ou Quitter. FR/EN : redémarrer.
+Le titre de cette compilation affiche encore TEST. Testée sur une installation Windows ; essais externes et validation autonome de cette compilation à compléter.
 
 CAPACITÉS ET LIMITES — 1.4
 27 LED pilotables, pas 27 états avion synchronisés. Sur le Sabre testé,
@@ -29,8 +35,3 @@ Pas de synchronisation native du frein de parking, pilote automatique,
 incendie, alertes moteur, carburant, huile, hydraulique ou électricité.
 DOOR expérimental, non validé, masqué par défaut. Ne pas utiliser comme
 indication fiable d'une panne réelle. Projet gratuit non officiel.
-V1.3 testée en vol, Tray et FR/EN sur une installation Windows ; V1.4
-change les icônes et la documentation. Recompiler et vérifier sous Windows.
-Publication publique après vérification des licences et essais externes.
-
-1.4.1 RC: protection double lancement / single-instance protection. Windows validation pending.

@@ -13,7 +13,7 @@ PREF=HOME/'preferences.json'
 logging.basicConfig(filename=HOME/'bravo_link.log',level=logging.INFO,format='%(asctime)s %(message)s',encoding='utf-8')
 class App:
  def __init__(self):
-  self.root=tk.Tk();self.root.title('Korea Bravo Link — Community 1.4.1 RC');self.root.geometry('720x710');self.p=read(PREF);self.d=Data();self.physical=PhysicalRules();self.driver=None;self.sock=None;self.retry=0;self.last=None;self.heartbeat=0;self.running=False;self.closed=False
+  self.root=tk.Tk();self.root.title('Korea Bravo Link — 1.4.3 TEST');self.root.geometry('720x710');self.p=read(PREF);self.d=Data();self.physical=PhysicalRules();self.driver=None;self.sock=None;self.retry=0;self.last=None;self.heartbeat=0;self.running=False;self.closed=False
   try:
    self.root.iconbitmap(str(ASSETS/"bravo.ico"))
    self.root.iconphoto(True,tk.PhotoImage(file=str(ASSETS/"bravo_icon.png")))

@@ -1,1 +1,1 @@
-Candidate for release; third-party compliance review and replacement test pending.
+V1.4.3: source distribution corresponding to supplied test build. Original application code MIT; third-party terms apply separately. See BUILD.txt and THIRD_PARTY.txt.
