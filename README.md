@@ -5,10 +5,22 @@
 
 # KOREA BRAVO LINK
 
-### Community Edition — V1.4.1 RC
+### Community Edition — V1.4.3
 **FREE • NO ADS • ENGLISH / FRANÇAIS**
 
 Developed by Bloodice for the IL-2 Korea community.
+## Downloads / Téléchargements
+
+- [Korea Bravo Link V1.4.3](https://github.com/BL00DICE/korea-Bravo-Link/releases/tag/v1.4.3)
+
+## Discover Korea Companion / Découvrez Korea Companion
+
+Free external cockpit and real-time flight instruments for IL-2 Korea.
+
+Cockpit externe gratuit et instruments de vol en temps réel pour IL-2 Korea.
+
+- [Korea Companion V4.3.2](https://github.com/BL00DICE/Korea-Companion/releases/tag/v4.3.2)
+
 
 ---
 ## Screenshots / Captures d'écran
@@ -70,24 +82,27 @@ Korea Bravo Link is a free, unofficial standalone Windows utility designed for H
 
 ### Download
 
-Public release in preparation.
+[Download Korea Bravo Link V1.4.3 for free](https://github.com/BL00DICE/korea-Bravo-Link/releases/tag/v1.4.3)
 
-Free of charge and without advertising.
+Completely free, open source and without advertising.
 
-### Coming next — KOREA COMPANION
+### Discover KOREA COMPANION
 
-A three-screen cockpit dashboard currently under development:
+Korea Companion V4.3.2 is now available for free!
 
-- Main simulator display.
-- Secondary multifunction display.
-- Interactive touchscreen tablet.
-- Live flight instruments.
+- Customizable multi-monitor configuration.
+- Optional independent flight center.
+- Optional touchscreen controls.
+- Real-time flight instruments.
 - Artificial horizon.
 - Engine monitoring.
-- Estimated ammunition tracking.
-- Honeycomb Bravo integration.
+- Estimated weapon tracking.
+- Saved window positions and sizes.
+- Compatibility with Korea Bravo Link.
 
-A working prototype has already been tested in flight.
+Both applications have been successfully tested together in flight.
+
+[Download Korea Companion V4.3.2 for free](https://github.com/BL00DICE/Korea-Companion/releases/tag/v4.3.2)
 
 ---
 
@@ -129,24 +144,28 @@ Korea Bravo Link est un logiciel Windows autonome, gratuit et non officiel, dest
 
 ### Téléchargement
 
-Publication en préparation.
+[Korea Bravo Link V1.4.3 – Télécharger gratuitement](https://github.com/BL00DICE/korea-Bravo-Link/releases/tag/v1.4.3)
 
-Entièrement gratuit et sans publicité.
+Entièrement gratuit, open source et sans publicité.
 
-### Et pour la suite — KOREA COMPANION
+### Découvrez KOREA COMPANION
 
-Un tableau de bord déporté sur trois écrans en cours de développement :
+Korea Companion V4.3.2 est désormais disponible gratuitement !
 
-- Écran principal du simulateur.
-- Écran secondaire multifonction.
-- Tablette tactile interactive.
+- Configuration multi-écrans personnalisable.
+- Centre de vol indépendant optionnel.
+- Commandes tactiles optionnelles.
 - Instruments de vol en temps réel.
 - Horizon artificiel.
 - Surveillance moteur.
-- Suivi estimé des munitions.
-- Intégration du Honeycomb Bravo.
+- Suivi estimé de l'armement.
+- Sauvegarde des positions et dimensions des fenêtres.
+- Compatibilité avec Korea Bravo Link.
 
-Un prototype fonctionnel a déjà été testé en vol.
+Les deux applications ont été testées ensemble en vol.
+
+[Korea Companion V4.3.2 – Télécharger gratuitement](https://github.com/BL00DICE/Korea-Companion/releases/tag/v4.3.2)
+
 
 ---
 
